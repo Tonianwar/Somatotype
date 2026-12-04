@@ -1,0 +1,21 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Private datasets and generated evaluation files
+data/
+dataset/
+*.xlsx
+*.xls
+*.csv
+Somatotype_Late_Fusion/models/*.keras
+Somatotype_Late_Fusion/models/*.h5
+Somatotype_Late_Fusion/models/*.joblib
+Somatotype_Late_Fusion/late_fusion_*.json
+*.docx
+~$*.docx
